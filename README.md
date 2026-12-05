@@ -1,16 +1,23 @@
-## Hi there 👋
+About Me
 
-<!--
-**masoda-moradi/masoda-moradi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in Computer Science, Web Development, Digital Technology, and Artificial Intelligence. I develop my skills through independent learning, practical experience, and personal projects.
 
-Here are some ideas to get you started:
+Skills & Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Web Development: HTML and CSS
+
+Programming: Python and JavaScript (Beginner, self-learning)
+
+Digital Skills: Digital Literacy and Microsoft Office
+
+Computer Skills: Windows and Data Organization
+
+Graphic Design: Graphic Design
+
+My Projects
+
+I enjoy creating practical digital projects and improving my programming skills through hands-on practice.
+
+My Goal
+
+To grow in technology, create useful digital solutions, and contribute my skills to meaningful projects.
